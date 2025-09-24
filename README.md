@@ -50,6 +50,11 @@ Building-Management-System-Server/
 ### **Simple Object Pattern Implementation**
 This project uses **Simple Object approach** instead of classes for better performance and maintainability:
 
+#### **Database Configuration**
+- **No Database Class** - Uses simple functions with module-level state
+- Direct function exports: `module.exports = { connect, getCollection, close }`
+- Better memory efficiency without class instantiation
+
 #### **Models (Data Layer)**
 - Handle all database operations using simple functions
 - Direct collection access in each function
